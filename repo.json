@@ -1,0 +1,57 @@
+{
+  "repo": "MSI-GS-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "MSI GS",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for MSI GS (5 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "msi",
+    "gs"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/MSI/GS/GS30 2M Shadow MS-13F1",
+      "slug": "msi-gs30-2m-shadow-ms-13f1-efi",
+      "title_en": "MSI GS30 2M Shadow MS-13F1",
+      "folder": "MSI-GS30-2M-Shadow-MS-13F1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GS/GS40 6QE Phantom MS-14A1",
+      "slug": "msi-gs40-6qe-phantom-ms-14a1-efi",
+      "title_en": "MSI GS40 6QE Phantom MS-14A1",
+      "folder": "MSI-GS40-6QE-Phantom-MS-14A1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GS/GS65 Stealth 9SE MS-16Q4",
+      "slug": "msi-gs65-stealth-9se-ms-16q4-efi",
+      "title_en": "MSI GS65 Stealth 9SE MS-16Q4",
+      "folder": "MSI-GS65-Stealth-9SE-MS-16Q4",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GS/GS66-Stealth-10SE 10SGS MS-16V1",
+      "slug": "msi-gs66-stealth-10se-10sgs-ms-16v1-efi",
+      "title_en": "MSI GS66-Stealth-10SE 10SGS MS-16V1",
+      "folder": "MSI-GS66-Stealth-10SE-10SGS-MS-16V1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GS/GS73VR 6RF MS-17B1",
+      "slug": "msi-gs73vr-6rf-ms-17b1-efi",
+      "title_en": "MSI GS73VR 6RF MS-17B1",
+      "folder": "MSI-GS73VR-6RF-MS-17B1",
+      "version": "1.0.8"
+    }
+  ]
+}
