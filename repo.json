@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "MSI GS",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for MSI GS (5 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for MSI GS Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",

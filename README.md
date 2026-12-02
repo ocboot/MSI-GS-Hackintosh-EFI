@@ -1,73 +1,38 @@
-# MSI GS — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="MSI GS Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-Intel-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-5-green.svg)](https://ocboot.com)
+<h1 align="center">MSI GS — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-Intel-lightgrey.svg" alt="Intel" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **MSI GS** (Laptop, Intel).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>MSI GS</strong> (Laptop, Intel).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **MSI GS30 2M Shadow MS-13F1** | - | - | macOS | [Download 7z](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS30-2M-Shadow-MS-13F1-EFI.7z) · [Details](https://ocboot.com/msi-gs30-2m-shadow-ms-13f1-efi/) |
-| **MSI GS40 6QE Phantom MS-14A1** | - | - | macOS | [Download 7z](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS40-6QE-Phantom-MS-14A1-EFI.7z) · [Details](https://ocboot.com/msi-gs40-6qe-phantom-ms-14a1-efi/) |
-| **MSI GS65 Stealth 9SE MS-16Q4** | - | - | macOS | [Download 7z](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS65-Stealth-9SE-MS-16Q4-EFI.7z) · [Details](https://ocboot.com/msi-gs65-stealth-9se-ms-16q4-efi/) |
-| **MSI GS66-Stealth-10SE 10SGS MS-16V1** | - | - | macOS | [Download 7z](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS66-Stealth-10SE-10SGS-MS-16V1-EFI.7z) · [Details](https://ocboot.com/msi-gs66-stealth-10se-10sgs-ms-16v1-efi/) |
-| **MSI GS73VR 6RF MS-17B1** | - | - | macOS | [Download 7z](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS73VR-6RF-MS-17B1-EFI.7z) · [Details](https://ocboot.com/msi-gs73vr-6rf-ms-17b1-efi/) |
+- **MSI GS30 2M Shadow MS-13F1** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS30-2M-Shadow-MS-13F1-EFI.7z) · [Details](https://ocboot.com/msi-gs30-2m-shadow-ms-13f1-efi/)
+- **MSI GS40 6QE Phantom MS-14A1** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS40-6QE-Phantom-MS-14A1-EFI.7z) · [Details](https://ocboot.com/msi-gs40-6qe-phantom-ms-14a1-efi/)
+- **MSI GS65 Stealth 9SE MS-16Q4** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS65-Stealth-9SE-MS-16Q4-EFI.7z) · [Details](https://ocboot.com/msi-gs65-stealth-9se-ms-16q4-efi/)
+- **MSI GS66-Stealth-10SE 10SGS MS-16V1** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS66-Stealth-10SE-10SGS-MS-16V1-EFI.7z) · [Details](https://ocboot.com/msi-gs66-stealth-10se-10sgs-ms-16v1-efi/)
+- **MSI GS73VR 6RF MS-17B1** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS73VR-6RF-MS-17B1-EFI.7z) · [Details](https://ocboot.com/msi-gs73vr-6rf-ms-17b1-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### MSI GS40 6QE Phantom MS-14A1
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-Before booting macOS, you must change several BIOS settings (instructions are included in the EFI package). Working: iGPU, audio, Ethernet, Wi-Fi (Bluetooth untested), battery status, trackpad, brightness control, CPU power management, etc.
+## Disclaimer
 
-Instructions: press Space on the OpenCore picker, select `modGRUBShell`, and run:
-
-1. Set DVMT to 128MB:
-`setup_var_3 0x472 0x4`
-
-2. Set DVMT Total Gfx Mem to MAX:
-`setup_var_3 0x473 0x3`
-
-3. Disable CFG Lock:
-`setup_var_3 0x114 0x0`
-
-All three steps are mandatory for this EFI.
-
-Known Issues: Webcam does not work; external HDMI output is untested.
-
-### MSI GS65 Stealth 9SE MS-16Q4
-
-Important Notes:
-
-In BIOS:
-Advanced -> System Agent (SA) -> Graphics Configuration -> set DVMT to 64MB and DVMT Total to MAX
-Under USB, set XHCI Hand-off to Enabled
-Disable Fast Boot
-
-144Hz display works; audio codec is ALC1220. If there is no sound after rebooting from Windows into macOS, shut down and cold-boot directly into macOS.
-
-Verified working: trackpad, iGPU, audio, Ethernet, Wi-Fi, Bluetooth (scans slowly, but pairs with devices), USB-C port, battery (readout may be inaccurate), brightness control, and webcam. Sleep is untested. Overall ~90% functional.
-
-### MSI GS73VR 6RF MS-17B1
-
-17-inch large-screen laptop.
-
-Battery status
-
-Trackpad
-
-Bluetooth
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>
