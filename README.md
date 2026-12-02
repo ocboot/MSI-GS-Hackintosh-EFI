@@ -17,11 +17,11 @@
 
 ## Supported Models
 
-- **MSI GS30 2M Shadow MS-13F1** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS30-2M-Shadow-MS-13F1-EFI.7z) · [Details](https://ocboot.com/msi-gs30-2m-shadow-ms-13f1-efi/)
-- **MSI GS40 6QE Phantom MS-14A1** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS40-6QE-Phantom-MS-14A1-EFI.7z) · [Details](https://ocboot.com/msi-gs40-6qe-phantom-ms-14a1-efi/)
-- **MSI GS65 Stealth 9SE MS-16Q4** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS65-Stealth-9SE-MS-16Q4-EFI.7z) · [Details](https://ocboot.com/msi-gs65-stealth-9se-ms-16q4-efi/)
-- **MSI GS66-Stealth-10SE 10SGS MS-16V1** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS66-Stealth-10SE-10SGS-MS-16V1-EFI.7z) · [Details](https://ocboot.com/msi-gs66-stealth-10se-10sgs-ms-16v1-efi/)
-- **MSI GS73VR 6RF MS-17B1** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS73VR-6RF-MS-17B1-EFI.7z) · [Details](https://ocboot.com/msi-gs73vr-6rf-ms-17b1-efi/)
+- **MSI GS30 2M Shadow MS-13F1** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS30-2M-Shadow-MS-13F1-EFI.7z) · [Details](https://ocboot.com/msi-gs30-2m-shadow-ms-13f1-hackintosh-efi/)
+- **MSI GS40 6QE Phantom MS-14A1** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS40-6QE-Phantom-MS-14A1-EFI.7z) · [Details](https://ocboot.com/msi-gs40-6qe-phantom-ms-14a1-hackintosh-efi/)
+- **MSI GS65 Stealth 9SE MS-16Q4** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS65-Stealth-9SE-MS-16Q4-EFI.7z) · [Details](https://ocboot.com/msi-gs65-stealth-9se-ms-16q4-hackintosh-efi/)
+- **MSI GS66-Stealth-10SE 10SGS MS-16V1** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS66-Stealth-10SE-10SGS-MS-16V1-EFI.7z) · [Details](https://ocboot.com/msi-gs66-stealth-10se-10sgs-ms-16v1-hackintosh-efi/)
+- **MSI GS73VR 6RF MS-17B1** — [EFI Download](https://github.com/ocboot/MSI-GS-Hackintosh-EFI/releases/download/latest/MSI-GS73VR-6RF-MS-17B1-EFI.7z) · [Details](https://ocboot.com/msi-gs73vr-6rf-ms-17b1-hackintosh-efi/)
 
 ## Installation Guide
 
